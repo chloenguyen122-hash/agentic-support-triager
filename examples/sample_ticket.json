@@ -1,0 +1,6 @@
+{
+  "ticket_id": "T-1001",
+  "customer_id": "cust_042",
+  "subject": "Getting 429 errors on every API call since this morning",
+  "body": "We upgraded our integration last night to poll more frequently and now every single request to /v1/records is failing with a 429. This is blocking our nightly sync job for our biggest client. Please help ASAP."
+}

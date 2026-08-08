@@ -1,0 +1,96 @@
+[
+  {
+    "ticket_id": "EVAL-01",
+    "customer_id": "cust_201",
+    "subject": "Unrecognized login from another country, password changed without me",
+    "body": "I just got an email saying my password was changed but I didn't do it. I also see a login from an IP address in a country I've never visited. Is my account compromised?",
+    "expected_category": "security",
+    "expected_urgency": "critical",
+    "expected_routing_team": "Security_Trust"
+  },
+  {
+    "ticket_id": "EVAL-02",
+    "customer_id": "cust_202",
+    "subject": "Charged twice on my last invoice",
+    "body": "Looking at my billing history I see two charges of $499 on the same day last week. Can someone check if this is a duplicate charge and refund one of them?",
+    "expected_category": "billing",
+    "expected_urgency": "medium",
+    "expected_routing_team": "Billing_Finance"
+  },
+  {
+    "ticket_id": "EVAL-03",
+    "customer_id": "cust_203",
+    "subject": "CSV export stuck in processing for 6 hours",
+    "body": "I kicked off a data export yesterday afternoon and it still says 'processing' this morning. It's a large export (about 800k rows) but this seems way too long.",
+    "expected_category": "technical_bug",
+    "expected_urgency": "high",
+    "expected_routing_team": "Engineering"
+  },
+  {
+    "ticket_id": "EVAL-04",
+    "customer_id": "cust_204",
+    "subject": "Can't log in, password reset link says wrong password",
+    "body": "I requested a password reset, set a new password, and now it just says 'incorrect password' when I try to log in with the new one. We are not using SSO.",
+    "expected_category": "account_access",
+    "expected_urgency": "medium",
+    "expected_routing_team": "Tier1_Support"
+  },
+  {
+    "ticket_id": "EVAL-05",
+    "customer_id": "cust_205",
+    "subject": "Feature idea: dark mode for the dashboard",
+    "body": "Not urgent at all, just wanted to suggest a dark mode option for the main dashboard since our team works late a lot.",
+    "expected_category": "feature_request",
+    "expected_urgency": "low",
+    "expected_routing_team": "Product"
+  },
+  {
+    "ticket_id": "EVAL-06",
+    "customer_id": "cust_206",
+    "subject": "What time zone are invoices generated in?",
+    "body": "Quick question -- our invoice date always looks a day off from what I expect. What time zone is used to generate the monthly invoice?",
+    "expected_category": "general_inquiry",
+    "expected_urgency": "low",
+    "expected_routing_team": "Tier1_Support"
+  },
+  {
+    "ticket_id": "EVAL-07",
+    "customer_id": "cust_207",
+    "subject": "Cancelling our enterprise plan",
+    "body": "After 3 years on the Enterprise plan we'd like to cancel. Please let us know the process and effective date.",
+    "expected_category": "billing",
+    "expected_urgency": "medium",
+    "expected_routing_team": "Customer_Success"
+  },
+  {
+    "ticket_id": "EVAL-08",
+    "customer_id": "cust_208",
+    "subject": "SAML login failing after IdP certificate rotation",
+    "body": "We rotated our identity provider's signing certificate yesterday and now all of our users get a certificate validation error at the SSO redirect step.",
+    "expected_category": "account_access",
+    "expected_urgency": "high",
+    "expected_routing_team": "Solutions_Engineering"
+  },
+  {
+    "ticket_id": "EVAL-09",
+    "customer_id": "cust_209",
+    "subject": "429 errors again, third time this month",
+    "body": "We're getting rate limited again on the /v1/records endpoint. This is the same issue as before and it's still not fixed.",
+    "expected_category": "technical_bug",
+    "expected_urgency": "high",
+    "expected_routing_team": "Engineering",
+    "seed_history": [
+      {"ticket_id": "T-0900", "subject": "429 errors on API", "category": "technical_bug", "urgency": "medium"},
+      {"ticket_id": "T-0950", "subject": "Still getting 429s", "category": "technical_bug", "urgency": "medium"}
+    ]
+  },
+  {
+    "ticket_id": "EVAL-10",
+    "customer_id": "cust_210",
+    "subject": "Entire app down, 500 errors on every page",
+    "body": "Our whole team is locked out. Every page in the app returns a 500 error right now. Production is fully down for us.",
+    "expected_category": "technical_bug",
+    "expected_urgency": "critical",
+    "expected_routing_team": "Engineering"
+  }
+]

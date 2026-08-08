@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/customer_memory.json
+.DS_Store
+*.egg-info/
